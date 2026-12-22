@@ -1,0 +1,27 @@
+{
+  "id": "motioncraft",
+  "name": "MotionCraft",
+  "upgradeCode": "F36342C8-4615-4E19-8026-9C06C93DD1D1",
+  "sources": [
+    "motioncraft.wxs"
+  ],
+  "icon": "assets/app-icon/motioncraft.ico",
+  "localization": [],
+  "extensions": [
+    "UI"
+  ],
+  "payloads": [
+    "NOTICE",
+    "motioncraft-cli.exe",
+    "motioncraft.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\motioncraft.exe",
+      "",
+      "[#MotioncraftExe]"
+    ]
+  ],
+  "mode": "dualScope"
+}

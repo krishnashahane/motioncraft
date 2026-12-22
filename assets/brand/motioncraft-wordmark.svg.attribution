@@ -1,0 +1,8 @@
+asset:        motioncraft-wordmark.svg
+title:        MotionCraft wordmark (dark ink)
+author:       MotionCraft contributors
+source:       original work
+license:      MIT OR Apache-2.0
+license-file: LICENSE-MIT, LICENSE-APACHE
+added:        2026-12-22
+notes:        App icon beside the name, set in Inter Bold and outlined to paths, so it renders without fonts. Shown in the About dialog and on the Home screen.

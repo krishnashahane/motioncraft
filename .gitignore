@@ -1,0 +1,14 @@
+*~
+plan/
+/target
+/crates/*/target/
+/dist
+/log
+.DS_Store
+__pycache__/
+/.nightly-tools
+/.nightly-input
+/craft-i18n
+/craft-fonts
+.env
+.env.*

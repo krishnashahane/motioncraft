@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "motioncraft": {
+      "command": "target/release/motioncraft-cli",
+      "args": ["mcp", "--bridge", "127.0.0.1:9886"]
+    },
+    "motioncraft-headless": {
+      "command": "target/release/motioncraft-cli",
+      "args": ["mcp", "--demo"]
+    }
+  }
+}

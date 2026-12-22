@@ -1,0 +1,8 @@
+asset:        motioncraft-nightly.svg
+title:        MotionCraft Nightly app icon, vector
+author:       MotionCraft contributors
+source:       original work
+license:      MIT OR Apache-2.0
+license-file: assets/app-icon/LICENSE.txt
+added:        2026-12-22
+notes:        The app icon's mark on the Nightly channel's violet field. See assets/app-icon/README.md.

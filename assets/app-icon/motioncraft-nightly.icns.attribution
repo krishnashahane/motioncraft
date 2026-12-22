@@ -1,0 +1,8 @@
+asset:        motioncraft-nightly.icns
+title:        MotionCraft Nightly app icon, motioncraft-nightly.icns
+author:       MotionCraft contributors
+source:       rendered from assets/app-icon/motioncraft-nightly.svg by packaging/icons.sh
+license:      MIT OR Apache-2.0
+license-file: assets/app-icon/LICENSE.txt
+added:        2026-12-22
+notes:        Regenerate with packaging/icons.sh.

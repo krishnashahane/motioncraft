@@ -1,0 +1,8 @@
+asset:        app.motioncraft.editor.svg
+title:        MotionCraft app icon, vector copy
+author:       MotionCraft contributors
+source:       copy of assets/app-icon/motioncraft.svg
+license:      MIT OR Apache-2.0
+license-file: assets/app-icon/LICENSE.txt
+added:        2026-12-22
+notes:        Copied by packaging/icons.sh.

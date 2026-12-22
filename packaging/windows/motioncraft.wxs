@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <?ifndef HasCraftFontLicences ?>
+  <?define HasCraftFontLicences=0 ?>
+  <?endif?>
+  <Package Name="MotionCraft" Manufacturer="MotionCraft" Version="$(var.Version)" UpgradeCode="F36342C8-4615-4E19-8026-9C06C93DD1D1" Scope="perUserOrMachine" Compressed="yes" Language="1033">
+    <SummaryInformation Description="MotionCraft video editor" Manufacturer="MotionCraft" />
+    <?include $(sys.SOURCEFILEDIR)install-policy.wxi?>
+    <!-- Same-version upgrades let successive pre-releases of one X.Y.Z replace each other
+         (MSI versions are numeric, so 1.2.3-rc.1 and 1.2.3-rc.2 are both 1.2.3). -->
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of MotionCraft is already installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <Icon Id="MotioncraftIcon.ico" SourceFile="$(var.IconPath)" />
+    <Property Id="ARPPRODUCTICON" Value="MotioncraftIcon.ico" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/krishnashahane/motioncraft" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/krishnashahane/motioncraft/releases" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/krishnashahane/motioncraft/issues" />
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="CraftSuiteFolder" Name="Craft">
+        <Directory Id="INSTALLFOLDER" Name="MotionCraft" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <Feature Id="Main" Title="MotionCraft" Level="1">
+      <?if $(var.HasCraftFontLicences) = 1 ?>
+      <ComponentGroupRef Id="CraftFontLicences" />
+      <?endif?>
+      <ComponentGroupRef Id="MotioncraftFiles" />
+    </Feature>
+  <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <UI>
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="InstallDirDlg" Order="2" Condition="NOT Installed" />
+      <Publish Dialog="InstallDirDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="2" Condition="NOT Installed" />
+    </UI>
+  </Package>
+
+  <Fragment>
+    <?if $(var.HasCraftFontLicences) = 1 ?>
+    <ComponentGroup Id="CraftFontLicences" Directory="INSTALLFOLDER">
+      <Files Include="$(var.DocsDir)\**" />
+    </ComponentGroup>
+    <?endif?>
+    <ComponentGroup Id="MotioncraftFiles" Directory="INSTALLFOLDER">
+      <Component Id="MotioncraftApp" Guid="691985FA-AAC5-4598-86C0-75E10DF39128">
+        <File Id="MotioncraftNotice" Source="$(var.BinDir)\NOTICE" KeyPath="no" />
+        <File Id="MotioncraftExe" Source="$(var.BinDir)\motioncraft.exe" KeyPath="yes">
+          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="MotionCraft" Description="MotionCraft video editor" WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="MotioncraftIcon.ico" IconIndex="0" />
+        </File>
+
+        <RegistryValue Root="HKMU" Key="Software\Microsoft\Windows\CurrentVersion\App Paths\motioncraft.exe" Value="[#MotioncraftExe]" Type="string" />
+      <RegistryValue Root="HKMU" Key="Software\MotionCraft" Name="InstallDir" Value="[INSTALLFOLDER]" Type="string" />
+      </Component>
+
+      <Component Id="MotioncraftCli">
+        <File Id="MotioncraftCliExe" Source="$(var.BinDir)\motioncraft-cli.exe" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>
