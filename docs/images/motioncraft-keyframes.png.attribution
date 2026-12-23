@@ -2,7 +2,7 @@ asset:        motioncraft-keyframes.png
 title:        README gallery: keyframe value/velocity graphs
 author:       MotionCraft contributors (screenshot); film/footage/music credits below
 source:       original work (screenshot of MotionCraft captured with its ui.screenshot control command)
-license:      MIT OR Apache-2.0 (screenshot); embedded film frames are public domain, music CC0-1.0
+license:      MIT (screenshot); embedded film frames are public domain, music CC0-1.0
 license-file:
 added:        2026-09-30
 notes:        Editing workspace; Effect Controls with the eased Motion > Scale push-in on the Night of the Living Dead title shot, value and velocity graphs. Downscaled to 2400 px. All UI icons are drawn in code; fonts are Inter and JetBrains Mono (OFL-1.1). Contains no Adobe artwork.

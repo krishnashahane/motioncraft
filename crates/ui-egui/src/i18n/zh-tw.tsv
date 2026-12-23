@@ -397,7 +397,7 @@
 	A clean-room, pure-Rust non-linear video editor.	以純 Rust 獨立實作的非線性影片剪輯軟體。
 	Source code on GitHub	GitHub 上的原始碼
 	Report an issue	回報問題
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0。字型：Inter、Noto Serif 與 JetBrains Mono（SIL OFL 1.1）。
+	MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT License。字型：Inter、Noto Serif 與 JetBrains Mono（SIL OFL 1.1）。
 	just now	剛剛
 	{n} s ago	{n} 秒前
 	{n} min ago	{n} 分鐘前

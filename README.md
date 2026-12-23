@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/krishnashahane/motioncraft/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/krishnashahane/motioncraft/ci.yml?branch=main&style=flat-square&label=CI"></a>
-  <a href="#license"><img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-f0443a?style=flat-square"></a>
+  <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f0443a?style=flat-square"></a>
   <img alt="Status: alpha" src="https://img.shields.io/badge/status-alpha-ffb23e?style=flat-square">
 </p>
 
@@ -76,4 +76,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as desc
 
 ## License
 
-[MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. Third-party notices are in [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md). Screenshots use public-domain footage.
+Released under the [MIT License](LICENSE). Third-party notices are in [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md). Screenshots use public-domain footage.

@@ -101,7 +101,7 @@ pub(crate) fn info() -> AboutInfo {
         .mark(wordmark())
         .community(AboutLink::new(tl!("Source code on GitHub").to_owned(), links::GITHUB).icon(IconId::new("code")))
         .links([AboutLink::new(tl!("Report an issue").to_owned(), links::ISSUES).icon(IconId::new("bug"))])
-        .built_with(tl!("MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).").to_owned())
+        .built_with(tl!("MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).").to_owned())
 }
 
 /// The contributor and model credits baked in at build time.

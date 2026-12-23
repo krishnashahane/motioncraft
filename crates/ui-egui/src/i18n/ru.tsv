@@ -407,7 +407,7 @@
 	A clean-room, pure-Rust non-linear video editor.	Нелинейный видеоредактор на чистом Rust, созданный по принципу чистой комнаты.
 	Source code on GitHub	Исходный код на GitHub
 	Report an issue	Сообщить о проблеме
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. Шрифты: Inter, Noto Serif и JetBrains Mono (SIL OFL 1.1).
+	MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT License. Шрифты: Inter, Noto Serif и JetBrains Mono (SIL OFL 1.1).
 	just now	только что
 	{n} s ago	{n} с назад
 	{n} min ago	{n} мин назад

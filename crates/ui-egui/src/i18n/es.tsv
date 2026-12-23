@@ -429,7 +429,7 @@
 	A clean-room, pure-Rust non-linear video editor.	Un editor de video no lineal en Rust puro, desarrollado en sala limpia.
 	Source code on GitHub	Código fuente en GitHub
 	Report an issue	Informar de un problema
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. Fuentes: Inter, Noto Serif y JetBrains Mono (SIL OFL 1.1).
+	MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT License. Fuentes: Inter, Noto Serif y JetBrains Mono (SIL OFL 1.1).
 	just now	ahora mismo
 	{n} s ago	hace {n} s
 	{n} min ago	hace {n} min

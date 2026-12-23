@@ -2,7 +2,7 @@ asset:        background.svg
 title:        MotionCraft macOS DMG window background
 author:       MotionCraft contributors
 source:       original work
-license:      MIT OR Apache-2.0
-license-file: LICENSE-MIT, LICENSE-APACHE
+license:      MIT
+license-file: LICENSE
 added:        2026-12-22
 notes:        Original work for this repository: the app icon's play mark (assets/app-icon/motioncraft.svg) drawn in the left panel, Ink and Paper on the right. Text is outlined Inter / JetBrains Mono glyph paths. packaging/macos/dmg/generate.py renders it to background.tiff. See packaging/macos/dmg/README.md.

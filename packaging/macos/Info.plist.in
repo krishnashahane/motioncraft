@@ -64,7 +64,7 @@
   <key>NSMicrophoneUsageDescription</key>
   <string>MotionCraft uses the microphone to record voice-over onto the timeline.</string>
   <key>NSHumanReadableCopyright</key>
-  <string>Copyright © the MotionCraft authors. MIT OR Apache-2.0.</string>
+  <string>Copyright © the MotionCraft authors. MIT License.</string>
 
   <!-- Finder opens a project by this claim. The exported type alone is not enough:
        without it Launch Services reports that MotionCraft cannot open a MotionCraft Project (#1229). -->

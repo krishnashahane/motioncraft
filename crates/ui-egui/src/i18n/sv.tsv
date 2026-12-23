@@ -417,7 +417,7 @@
 	A clean-room, pure-Rust non-linear video editor.	En icke-linjär videoredigerare i ren Rust, utvecklad enligt clean room-metoden.
 	Source code on GitHub	Källkod på GitHub
 	Report an issue	Rapportera ett problem
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. Typsnitt: Inter, Noto Serif och JetBrains Mono (SIL OFL 1.1).
+	MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT License. Typsnitt: Inter, Noto Serif och JetBrains Mono (SIL OFL 1.1).
 	just now	nyss
 	{n} s ago	för {n} s sedan
 	{n} min ago	för {n} min sedan

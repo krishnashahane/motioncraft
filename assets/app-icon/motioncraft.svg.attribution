@@ -2,7 +2,7 @@ asset:        motioncraft.svg
 title:        MotionCraft app icon, canonical vector
 author:       MotionCraft contributors
 source:       original work
-license:      MIT OR Apache-2.0
+license:      MIT
 license-file: assets/app-icon/LICENSE.txt
 added:        2026-12-22
 notes:        Play mark with three motion trails on a dark tile with a warm glow; 512 viewBox, rx=112. See assets/app-icon/README.md.

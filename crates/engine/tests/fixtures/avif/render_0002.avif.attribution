@@ -2,7 +2,7 @@ asset:        render_0002.avif
 title:        Numbered AVIF with constant transparency
 author:       MotionCraft contributors
 source:       Original synthetic colour and alpha planes encoded by make.ps1 with FFmpeg 7.1 (libaom-av1)
-license:      MIT OR Apache-2.0
+license:      MIT
 license-file:
 added:        2026-12-16
 notes:        Red at alpha 64 for frame 1 and blue at alpha 192 for frame 2. No external media.

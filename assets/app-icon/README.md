@@ -38,4 +38,4 @@ The web app's `apps/motioncraft-web/web/favicon.png` (128 px) comes from the sam
 Run `packaging/icons.sh` (needs `resvg`; `iconutil` on macOS for the `.icns`; the `.ico` is packed by
 `cargo xtask ico`). Every derived file needs its `.attribution` sidecar and a row in `ATTRIBUTION.md`.
 
-Licence: [LICENSE.txt](LICENSE.txt) (MIT OR Apache-2.0).
+Licence: [LICENSE.txt](LICENSE.txt) (MIT).

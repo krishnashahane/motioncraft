@@ -416,7 +416,7 @@
 	A clean-room, pure-Rust non-linear video editor.	Nelineární videoeditor napsaný čistě v Rustu, vytvořený nezávislou implementací.
 	Source code on GitHub	Zdrojový kód na GitHubu
 	Report an issue	Nahlásit problém
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. Písma: Inter, Noto Serif a JetBrains Mono (SIL OFL 1.1).
+	MIT License. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT License. Písma: Inter, Noto Serif a JetBrains Mono (SIL OFL 1.1).
 	just now	právě teď
 	{n} s ago	před {n} s
 	{n} min ago	před {n} min

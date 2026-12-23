@@ -2,7 +2,7 @@ asset:        hi.tsv
 title:        Hindi interface translation catalog
 author:       MotionCraft contributors
 source:       original work
-license:      MIT OR Apache-2.0
-license-file: LICENSE-MIT and LICENSE-APACHE
+license:      MIT
+license-file: LICENSE
 added:        2026-12-09
 notes:        AI-assisted clean-room English-to-Hindi translations, shared with craft-i18n locales/hi/ (motioncraft.tsv, then common.tsv, at craft-i18n@02f59568; credits in craft-i18n's ATTRIBUTION.md); the 49 rows that catalog lacked were written here the same way. Not yet reviewed line by line by a native speaker.

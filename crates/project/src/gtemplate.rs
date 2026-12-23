@@ -474,7 +474,7 @@ fn builtin(
         category: category.into(),
         description: description.into(),
         author: "MotionCraft contributors".into(),
-        license: "MIT OR Apache-2.0".into(),
+        license: "MIT".into(),
         tags: vec![category.to_ascii_lowercase()],
         duration: Tick(seconds * TICKS_PER_SECOND),
         layers,

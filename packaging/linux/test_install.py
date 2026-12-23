@@ -32,7 +32,7 @@ class InstallTests(unittest.TestCase):
             (self.bundle / "bin" / name).write_text(
                 '#!/bin/sh\nprintf \'%s\\n\' "$0" "$@" > "$(dirname "$0")/launched"\n'
             )
-        for path in ("doc/motioncraft/LICENSE-MIT", "icons/hicolor/test", "mime/packages/test.xml"):
+        for path in ("doc/motioncraft/LICENSE", "icons/hicolor/test", "mime/packages/test.xml"):
             target = self.share / path
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text("fixture\n")
@@ -50,7 +50,7 @@ class InstallTests(unittest.TestCase):
         other.parent.mkdir(parents=True)
         other.write_text("unrelated\n")
         for version in ("first", "updated"):
-            (self.bundle / "share/doc/motioncraft/LICENSE-MIT").write_text(version)
+            (self.bundle / "share/doc/motioncraft/LICENSE").write_text(version)
             result = self.install("--prefix", prefix)
             self.assertEqual(result.returncode, 0, result.stderr)
             for name in ("motioncraft", "motioncraft-cli"):
@@ -58,7 +58,7 @@ class InstallTests(unittest.TestCase):
                 self.assertEqual(
                     (prefix / "bin" / name).read_bytes(), (self.bundle / "bin" / name).read_bytes()
                 )
-            self.assertEqual((prefix / "share/doc/motioncraft/LICENSE-MIT").read_text(), version)
+            self.assertEqual((prefix / "share/doc/motioncraft/LICENSE").read_text(), version)
             self.assertTrue((prefix / "share/icons/hicolor/test").is_file())
             self.assertTrue((prefix / "share/mime/packages/test.xml").is_file())
             self.assertEqual(other.read_text(), "unrelated\n")

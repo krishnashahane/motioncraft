@@ -22,4 +22,4 @@ Setup per OS, conventions, and how to add commands, effects, codecs and panels:
 [docs/contributing.md](docs/contributing.md). Design: [docs/architecture.md](docs/architecture.md).
 Tests: [docs/testing.md](docs/testing.md).
 
-Contributions are licensed under MIT OR Apache-2.0, the project licence.
+Contributions are licensed under MIT, the project licence.

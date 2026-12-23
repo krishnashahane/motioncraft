@@ -17,7 +17,7 @@ import tarfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from nightly_paths import OwnedBuildRoot
 
-APP_DOCS = {"README.md", "LICENSE", "LICENSE-MIT", "LICENSE-APACHE", "COPYRIGHT", "NOTICE", "ATTRIBUTION.md"}
+APP_DOCS = {"README.md", "LICENSE", "COPYRIGHT", "NOTICE", "ATTRIBUTION.md"}
 MAX_MEMBER_BYTES = 512 * 1024 * 1024
 MAX_TOTAL_BYTES = 1024 * 1024 * 1024
 MAX_MEMBERS = 128
@@ -45,7 +45,7 @@ def checked_entries(root, stage):
             raise ValueError(f"case-colliding nightly member: {name}")
         folded.add(name.casefold())
     # `motioncraft` is the launcher and `motioncraft-bin` the GUI it starts with the Launcher profile.
-    required = {"motioncraft", "motioncraft-bin", "motioncraft-nightly.png", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "NOTICE", "ATTRIBUTION.md"}
+    required = {"motioncraft", "motioncraft-bin", "motioncraft-nightly.png", "README.md", "LICENSE", "NOTICE", "ATTRIBUTION.md"}
     if not required.issubset({item.name for item in entries}):
         raise ValueError("required GUI/icon/notices missing")
     return entries

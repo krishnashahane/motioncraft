@@ -2,7 +2,7 @@ asset:        zh-tw.tsv
 title:        Traditional Chinese (Taiwan) interface translation catalog
 author:       MotionCraft contributors
 source:       original work
-license:      MIT OR Apache-2.0
-license-file: LICENSE-MIT and LICENSE-APACHE
+license:      MIT
+license-file: LICENSE
 added:        2026-10-13
 notes:        AI-assisted English-to-Traditional-Chinese interface translations using Taiwan video-editing vocabulary.

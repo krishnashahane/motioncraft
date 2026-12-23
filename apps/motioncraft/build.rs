@@ -73,7 +73,7 @@ mod windows {
         res.set_icon(super::build_channel::windows_icon_path(nightly))
             .set("ProductName", if nightly { "MotionCraft Nightly" } else { "MotionCraft" })
             .set("FileDescription", if nightly { "MotionCraft Nightly video editor" } else { "MotionCraft video editor" })
-            .set("LegalCopyright", "Copyright (c) the MotionCraft contributors. MIT OR Apache-2.0.")
+            .set("LegalCopyright", "Copyright (c) the MotionCraft contributors. MIT License.")
             .set("OriginalFilename", "motioncraft.exe")
             .set("InternalName", "motioncraft");
         if nightly {

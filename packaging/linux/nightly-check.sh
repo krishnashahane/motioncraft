@@ -46,12 +46,12 @@ with tarfile.open(sys.argv[1], 'r:gz') as archive:
 PY
 tar -xzf "$INPUT" -C "$WORK/payload"
 entries="$(ls -A "$WORK/payload")"
-for name in motioncraft motioncraft-bin motioncraft-nightly.png LICENSE-MIT LICENSE-APACHE NOTICE ATTRIBUTION.md; do
+for name in motioncraft motioncraft-bin motioncraft-nightly.png LICENSE NOTICE ATTRIBUTION.md; do
   [[ -f "$WORK/payload/$name" && ! -L "$WORK/payload/$name" ]] || die "the archive has no regular $name"
 done
 for name in $entries; do
   case "$name" in
-    motioncraft | motioncraft-bin | motioncraft-nightly.png | README.md | LICENSE | LICENSE-MIT | LICENSE-APACHE | COPYRIGHT | NOTICE | ATTRIBUTION.md) ;;
+    motioncraft | motioncraft-bin | motioncraft-nightly.png | README.md | LICENSE | COPYRIGHT | NOTICE | ATTRIBUTION.md) ;;
     OFL-*.txt) ;;
     *) die "unexpected nightly member: $name" ;;
   esac

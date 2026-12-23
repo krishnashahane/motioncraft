@@ -96,7 +96,7 @@ done
 
 for f in bin/motioncraft bin/motioncraft-cli "share/applications/$APP_ID.desktop" \
   "share/icons/hicolor/256x256/apps/$APP_ID.png" "share/icons/hicolor/scalable/apps/$APP_ID.svg" \
-  share/doc/motioncraft/LICENSE-MIT share/doc/motioncraft/LICENSE-APACHE; do
+  share/doc/motioncraft/LICENSE share/doc/motioncraft/NOTICE; do
   if [[ ! -e "$STAGE/$f" ]]; then echo "error: $f is missing from the package" >&2; exit 1; fi
 done
 
