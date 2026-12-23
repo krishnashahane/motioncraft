@@ -37,9 +37,21 @@ use serde::Deserialize as _;
 use crate::MotioncraftApp;
 
 /// The key under which the shared built-in themes keep this app's tuned colours and shapes (their
-/// per-app pins). It is set by the theme files of the pinned UI library, so it is not the product
-/// name; it never appears in the UI.
-pub const APP_ID: &str = "filmcraft";
+/// per-app pins). The UI library keys this app the same way it tags its project files, so it is
+/// the part of [`motioncraft_format::FORMAT_ID`] before the dot. It never appears in the UI.
+pub const APP_ID: &str = library_key(motioncraft_format::FORMAT_ID);
+
+const fn library_key(format_id: &str) -> &str {
+    let bytes = format_id.as_bytes();
+    let mut end = 0;
+    while end < bytes.len() && bytes[end] != b'.' {
+        end += 1;
+    }
+    match core::str::from_utf8(bytes.split_at(end).0) {
+        Ok(key) => key,
+        Err(_) => format_id,
+    }
+}
 
 /// The suite theme MotionCraft's Darkest look pins: MotionCraft Dark.
 const STUDIO: &str = "craft.studio";

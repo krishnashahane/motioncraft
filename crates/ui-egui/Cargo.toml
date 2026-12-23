@@ -54,6 +54,7 @@ motioncraft-text = { workspace = true }
 motioncraft-captions = { workspace = true }
 motioncraft-audio-dsp = { workspace = true }
 motioncraft-engine = { workspace = true }
+motioncraft-format = { workspace = true }
 motioncraft-export = { workspace = true }
 motioncraft-gpu = { workspace = true }
 motioncraft-scopes = { workspace = true }
@@ -88,7 +89,6 @@ motioncraft-codecs = { workspace = true }
 motioncraft-platform = { workspace = true }
 motioncraft-interchange = { workspace = true }
 motioncraft-testkit = { workspace = true }
-motioncraft-format = { workspace = true }
 # A dependency's dev-dependencies do not propagate through egui_kittest: name the fonts this
 # test root needs explicitly so glyph and accessibility assertions run against the bundled faces.
 egui = { workspace = true, features = ["default_fonts", "monochrome_emoji_fonts"] }
